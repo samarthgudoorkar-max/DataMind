@@ -1,0 +1,501 @@
+order_id,order_date,region,country,channel,category,customer_segment,units_sold,unit_price,discount_pct,net_revenue
+ORD-10377,2025-04-09,Europe,France,Online Direct,Cloud Storage,Mid-Market,36,205.11,15.0,6276.37
+ORD-10459,2025-11-03,Latin America,Mexico,Partner Reseller,Hardware Terminal,Enterprise,6,463.23,5.0,2640.41
+ORD-10099,2025-05-11,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Mid-Market,4,425.84,5.0,1618.19
+ORD-10189,2025-07-04,Latin America,Brazil,Partner Reseller,Hardware Terminal,Enterprise,11,750.35,0.0,8253.85
+ORD-10293,2025-11-10,Europe,France,Online Direct,Consulting Services,Enterprise,31,854.63,20.0,21194.82
+ORD-10453,2025-02-13,Europe,France,Enterprise Sales,Hardware Terminal,Enterprise,32,557.41,,17837.12
+ORD-10390,2025-11-01,Asia Pacific,Japan,Enterprise Sales,Analytics Suite,Mid-Market,12,480.43,0.0,5765.16
+ORD-10052,2025-06-19,North America,United States,Retail Store,Cloud Storage,Small Business,24,153.09,20.0,2939.33
+ORD-10207,2025-11-20,North America,Canada,Online Direct,Consulting Services,Enterprise,16,730.99,20.0,9356.67
+ORD-10010,2025-11-08,Asia Pacific,Singapore,Online Direct,Hardware Terminal,Enterprise,33,1113.6,20.0,29399.04
+ORD-10314,2025-12-26,North America,United States,Online Direct,Analytics Suite,Small Business,14,627.33,20.0,7026.1
+ORD-10292,2025-12-14,North America,United States,Retail Store,Analytics Suite,Mid-Market,3,314.7,,944.1
+ORD-10419,2025-07-08,Latin America,Brazil,Partner Reseller,Cloud Storage,Small Business,38,134.43,10.0,4597.51
+ORD-10169,2025-08-31,Latin America,Mexico,Partner Reseller,Consulting Services,Mid-Market,27,911.52,20.0,19688.83
+ORD-10245,2025-10-05,Asia Pacific,Australia,Online Direct,Hardware Terminal,Small Business,10,847.96,15.0,7207.66
+ORD-10085,2025-10-06,North America,Canada,Partner Reseller,Analytics Suite,Enterprise,29,463.43,10.0,12095.52
+ORD-10241,2025-05-08,Europe,France,Retail Store,Consulting Services,Mid-Market,25,664.88,20.0,13297.6
+ORD-10151,2025-01-26,Asia Pacific,Australia,Enterprise Sales,Hardware Terminal,Small Business,18,524.33,5.0,8966.04
+ORD-10287,2025-05-12,Europe,United Kingdom,,Analytics Suite,Small Business,32,348.17,0.0,11141.44
+ORD-10436,2025-04-04,Latin America,Mexico,Retail Store,Consulting Services,Enterprise,10,1323.6,15.0,11250.6
+ORD-10257,2025-05-15,Latin America,Mexico,Partner Reseller,Analytics Suite,Mid-Market,12,434.7,0.0,5216.4
+ORD-10340,2025-07-31,Asia Pacific,Japan,Partner Reseller,Hardware Terminal,Mid-Market,37,697.89,5.0,24530.83
+ORD-10087,2025-11-02,Asia Pacific,Japan,Enterprise Sales,Analytics Suite,Small Business,14,518.69,5.0,6898.58
+ORD-10165,2025-06-27,Europe,France,Online Direct,Analytics Suite,Mid-Market,35,455.41,15.0,13548.45
+ORD-10254,2025-04-16,North America,Canada,Retail Store,Analytics Suite,Small Business,11,526.85,10.0,5215.82
+ORD-10327,2025-01-22,Europe,Germany,Enterprise Sales,Consulting Services,Enterprise,15,1232.94,5.0,17569.4
+ORD-10166,2025-11-03,Europe,Germany,Online Direct,Analytics Suite,Mid-Market,2,383.86,15.0,652.56
+ORD-10023,2025-12-01,Europe,France,Partner Reseller,Analytics Suite,Mid-Market,19,351.52,20.0,5343.1
+ORD-10391,2025-04-27,Asia Pacific,Japan,Retail Store,Analytics Suite,Mid-Market,23,633.12,0.0,14561.76
+ORD-10251,2025-07-17,North America,Canada,Partner Reseller,Cloud Storage,Enterprise,23,117.35,,2699.05
+ORD-10478,2025-01-23,Europe,United Kingdom,Online Direct,Analytics Suite,Mid-Market,14,459.52,15.0,5468.29
+ORD-10215,2025-09-23,Latin America,Mexico,Enterprise Sales,Consulting Services,Small Business,7,540.99,5.0,3597.58
+ORD-10209,2025-05-08,Asia Pacific,Australia,Online Direct,Cloud Storage,Mid-Market,4,238.76,5.0,907.29
+ORD-10182,2025-06-11,North America,United States,Retail Store,Hardware Terminal,Enterprise,18,1103.48,,19862.64
+ORD-10194,2025-11-01,Latin America,Brazil,Retail Store,Consulting Services,Small Business,27,1034.72,20.0,22349.95
+ORD-10330,2025-09-21,Latin America,Mexico,Partner Reseller,Consulting Services,Small Business,1,996.67,0.0,996.67
+ORD-10397,2025-04-19,North America,United States,Enterprise Sales,Hardware Terminal,,8,651.89,20.0,4172.1
+ORD-10201,2025-03-30,Europe,Germany,Retail Store,Hardware Terminal,Small Business,26,866.12,20.0,18015.3
+ORD-10120,2025-09-26,North America,United States,Partner Reseller,Consulting Services,,23,758.91,0.0,17454.93
+ORD-10271,2025-10-15,Latin America,Mexico,Enterprise Sales,Consulting Services,Small Business,26,,10.0,
+ORD-10316,2025-02-02,Europe,Germany,Retail Store,Consulting Services,Enterprise,25,1152.7,20.0,23054.0
+ORD-10360,2025-08-04,Europe,Germany,Retail Store,Consulting Services,Mid-Market,19,962.01,10.0,16450.37
+ORD-10477,2025-09-12,Asia Pacific,Australia,Retail Store,Cloud Storage,Enterprise,8,206.44,15.0,1403.79
+ORD-10077,2025-10-17,Latin America,Mexico,Retail Store,Hardware Terminal,Small Business,19,436.67,0.0,8296.73
+ORD-10139,2025-03-23,Asia Pacific,Japan,Partner Reseller,Consulting Services,Enterprise,4,804.09,5.0,3055.54
+ORD-10333,2025-04-21,North America,United States,Enterprise Sales,Consulting Services,Small Business,2,1339.44,0.0,2678.88
+ORD-10434,2025-11-19,Latin America,Brazil,Retail Store,Analytics Suite,Enterprise,6,456.32,20.0,2190.34
+ORD-10457,2025-12-11,Asia Pacific,Singapore,Partner Reseller,Hardware Terminal,Enterprise,17,917.3,5.0,14814.39
+ORD-10264,2025-04-27,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Mid-Market,20,633.06,0.0,12661.2
+ORD-10044,2025-11-29,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Mid-Market,2,989.26,5.0,1879.59
+ORD-10441,2025-03-17,North America,United States,Retail Store,Hardware Terminal,Small Business,4,488.81,0.0,1955.24
+ORD-10364,2025-09-01,Latin America,Mexico,Partner Reseller,Consulting Services,Enterprise,34,1303.05,10.0,39873.33
+ORD-10039,2025-10-04,Latin America,Mexico,Partner Reseller,Consulting Services,Mid-Market,29,610.51,10.0,15934.31
+ORD-10354,2025-04-18,Asia Pacific,Singapore,Enterprise Sales,Consulting Services,Small Business,34,958.66,,32594.44
+ORD-10258,2025-04-27,Latin America,Mexico,Partner Reseller,Analytics Suite,Small Business,7,323.43,20.0,1811.21
+ORD-10422,2025-01-13,Asia Pacific,Japan,Retail Store,Consulting Services,Enterprise,15,1184.81,,17772.15
+ORD-10160,2025-04-14,Latin America,Brazil,Online Direct,Consulting Services,Mid-Market,5,1374.69,20.0,5498.76
+ORD-10187,2025-07-01,Latin America,Mexico,Online Direct,Cloud Storage,Mid-Market,29,166.9,0.0,4840.1
+ORD-10112,2025-11-02,Europe,United Kingdom,Partner Reseller,Analytics Suite,Small Business,34,304.72,5.0,9842.46
+ORD-10006,2025-04-19,Europe,United Kingdom,Partner Reseller,Cloud Storage,Enterprise,15,210.6,0.0,3159.0
+ORD-10131,2025-03-13,Asia Pacific,Australia,Online Direct,Hardware Terminal,Enterprise,12,1023.21,5.0,11664.59
+ORD-10489,2025-10-15,North America,Canada,Online Direct,Consulting Services,Small Business,3,872.67,0.0,2618.01
+ORD-10268,2025-12-19,North America,United States,Retail Store,Cloud Storage,Mid-Market,38,165.97,10.0,5676.17
+ORD-10401,2025-12-17,Europe,France,Online Direct,Analytics Suite,Small Business,20,420.09,10.0,7561.62
+ORD-10171,2025-02-07,Europe,Germany,Retail Store,Hardware Terminal,Small Business,13,459.17,0.0,5969.21
+ORD-10273,2025-08-03,Europe,France,Online Direct,Consulting Services,Small Business,9,1196.37,10.0,9690.6
+ORD-10418,2025-02-25,North America,United States,Partner Reseller,Analytics Suite,Enterprise,37,616.83,0.0,22822.71
+ORD-10250,2025-11-22,North America,United States,Enterprise Sales,Analytics Suite,Enterprise,22,580.68,5.0,12136.21
+ORD-10104,2025-10-24,North America,United States,Enterprise Sales,Cloud Storage,Small Business,5,104.23,20.0,416.92
+ORD-10372,2025-03-04,Europe,United Kingdom,Retail Store,Analytics Suite,Enterprise,13,639.32,0.0,8311.16
+ORD-10138,2025-02-24,Latin America,Mexico,Enterprise Sales,Hardware Terminal,Mid-Market,23,1161.28,20.0,21367.55
+ORD-10041,2025-10-03,Latin America,Brazil,Retail Store,Consulting Services,,23,811.74,15.0,15869.52
+ORD-10261,2025-12-25,Europe,France,Online Direct,Analytics Suite,Mid-Market,36,417.19,0.0,15018.84
+ORD-10128,2025-08-16,Latin America,Brazil,Enterprise Sales,Hardware Terminal,Small Business,3,879.87,10.0,2375.65
+ORD-10381,2025-04-14,Asia Pacific,Singapore,Partner Reseller,Analytics Suite,Small Business,5,307.07,0.0,1535.35
+ORD-10066,2025-11-28,North America,United States,Partner Reseller,Analytics Suite,Enterprise,15,676.98,0.0,10154.7
+ORD-10089,2025-10-31,Asia Pacific,Japan,Online Direct,Cloud Storage,Small Business,8,198.03,20.0,1267.39
+ORD-10055,2025-05-10,North America,United States,Enterprise Sales,Consulting Services,Enterprise,37,798.75,0.0,29553.75
+ORD-10337,2025-07-15,Europe,France,Online Direct,Consulting Services,Mid-Market,3,1174.85,15.0,2995.87
+ORD-10367,2025-07-30,Latin America,Brazil,Retail Store,Consulting Services,Mid-Market,19,1083.27,5.0,19553.02
+ORD-10368,2025-12-22,Latin America,Mexico,Retail Store,Consulting Services,Enterprise,28,1109.04,20.0,24842.5
+ORD-10469,2025-08-23,Asia Pacific,Singapore,Retail Store,Analytics Suite,Enterprise,22,597.23,20.0,10511.25
+ORD-10443,2025-07-03,North America,United States,Enterprise Sales,Cloud Storage,Enterprise,279,223.68,20.0,49925.38
+ORD-10145,2025-12-19,Asia Pacific,Australia,Retail Store,Hardware Terminal,Enterprise,24,671.74,10.0,14509.58
+ORD-10127,2025-03-15,Latin America,Mexico,Online Direct,Analytics Suite,Mid-Market,24,490.1,0.0,11762.4
+ORD-10222,2025-12-26,North America,United States,Online Direct,Analytics Suite,Mid-Market,33,401.73,15.0,11268.53
+ORD-10061,2025-02-16,Latin America,Mexico,Partner Reseller,Consulting Services,Small Business,3,1349.37,0.0,4048.11
+ORD-10105,2025-09-17,Latin America,Mexico,Partner Reseller,Cloud Storage,Mid-Market,29,179.18,10.0,4676.6
+ORD-10492,2025-02-25,Asia Pacific,Singapore,Online Direct,Cloud Storage,Mid-Market,6,88.23,0.0,529.38
+ORD-10102,2025-06-23,North America,Canada,Retail Store,Hardware Terminal,Enterprise,16,751.11,10.0,10815.98
+ORD-10001,2025-04-22,North America,United States,Enterprise Sales,Cloud Storage,Enterprise,35,89.34,,3126.9
+ORD-10069,2025-10-20,Latin America,Brazil,Retail Store,Hardware Terminal,Small Business,25,766.06,5.0,18193.92
+ORD-10427,2025-03-01,North America,United States,Online Direct,Hardware Terminal,Small Business,35,1060.23,20.0,29686.44
+ORD-10373,2025-08-31,Europe,Germany,Retail Store,Cloud Storage,Enterprise,13,151.04,5.0,1865.34
+ORD-10130,2025-02-14,Asia Pacific,Singapore,Enterprise Sales,Hardware Terminal,Mid-Market,13,513.2,15.0,5670.86
+ORD-10233,2025-05-02,Asia Pacific,Singapore,Online Direct,Analytics Suite,Small Business,26,319.18,5.0,7883.75
+ORD-10141,2025-05-16,Latin America,Brazil,Partner Reseller,Analytics Suite,Mid-Market,31,,5.0,
+ORD-10464,2025-07-19,North America,United States,Partner Reseller,Consulting Services,Mid-Market,10,,,
+ORD-10278,2025-03-28,Latin America,Brazil,Enterprise Sales,Analytics Suite,Small Business,12,412.23,5.0,4699.42
+ORD-10098,2025-02-28,North America,United States,Online Direct,Analytics Suite,Small Business,28,479.41,20.0,10738.78
+ORD-10396,2025-02-27,Europe,Germany,Retail Store,Cloud Storage,Enterprise,13,188.08,0.0,2445.04
+ORD-10232,2025-07-31,Europe,France,Retail Store,Consulting Services,Enterprise,18,624.65,20.0,8994.96
+ORD-10300,2025-04-01,Latin America,Mexico,Enterprise Sales,Consulting Services,,4,1043.44,20.0,3339.01
+ORD-10221,2025-01-09,North America,Canada,Enterprise Sales,Consulting Services,Small Business,27,872.53,0.0,23558.31
+ORD-10184,2025-07-23,Latin America,Brazil,Enterprise Sales,Hardware Terminal,Enterprise,244,1057.39,20.0,206402.53
+ORD-10325,2025-10-29,North America,Canada,Enterprise Sales,Analytics Suite,Small Business,35,474.12,5.0,15764.49
+ORD-10334,2025-05-16,Latin America,Mexico,Enterprise Sales,Cloud Storage,Small Business,10,206.11,20.0,1648.88
+ORD-10440,2025-07-27,Europe,United Kingdom,Online Direct,Consulting Services,Small Business,30,836.09,10.0,22574.43
+ORD-10383,2025-12-29,Europe,France,Online Direct,Consulting Services,Enterprise,24,1047.8,10.0,22632.48
+ORD-10449,2025-01-28,Asia Pacific,Singapore,Online Direct,Cloud Storage,Small Business,5,187.87,20.0,751.48
+ORD-10110,2025-07-12,Europe,Germany,Enterprise Sales,Hardware Terminal,Small Business,26,518.0,20.0,10774.4
+ORD-10493,2025-03-09,Europe,Germany,Enterprise Sales,Consulting Services,Enterprise,34,1406.42,20.0,38254.62
+ORD-10313,2025-09-21,Asia Pacific,Australia,Online Direct,Hardware Terminal,Small Business,29,789.97,10.0,20618.22
+ORD-10431,2025-06-09,North America,Canada,Online Direct,Hardware Terminal,Enterprise,7,815.64,20.0,4567.58
+ORD-10412,2025-07-21,North America,United States,Retail Store,Analytics Suite,Enterprise,12,593.71,5.0,6768.29
+ORD-10167,2025-06-13,North America,United States,Retail Store,Consulting Services,Enterprise,4,667.52,20.0,2136.06
+ORD-10195,2025-08-09,North America,United States,Partner Reseller,Cloud Storage,Enterprise,37,237.3,10.0,7902.09
+ORD-10345,2025-07-27,North America,United States,Online Direct,Hardware Terminal,Enterprise,11,486.0,15.0,4544.1
+ORD-10019,2025-01-30,Latin America,Brazil,Partner Reseller,Consulting Services,Small Business,36,1142.3,5.0,39066.66
+ORD-10321,2025-02-21,North America,Canada,Partner Reseller,Analytics Suite,Small Business,32,661.1,5.0,20097.44
+ORD-10199,2025-04-12,Europe,France,Retail Store,Consulting Services,Mid-Market,12,709.61,20.0,6812.26
+ORD-10162,2025-02-07,Europe,France,Online Direct,Consulting Services,Mid-Market,2,900.31,20.0,1440.5
+ORD-10446,2025-08-06,North America,United States,Retail Store,Consulting Services,Enterprise,6,664.87,20.0,3191.38
+ORD-10024,2025-04-15,North America,Canada,Online Direct,Cloud Storage,Enterprise,36,100.65,10.0,3261.06
+ORD-10026,2025-08-09,Latin America,Mexico,Online Direct,Analytics Suite,Small Business,10,502.78,5.0,4776.41
+ORD-10116,2025-09-15,North America,United States,Enterprise Sales,Consulting Services,Enterprise,29,1345.01,15.0,33154.5
+ORD-10335,2025-12-17,Europe,France,Retail Store,Analytics Suite,Mid-Market,9,332.34,20.0,2392.85
+ORD-10053,2025-04-09,Asia Pacific,Australia,Partner Reseller,Hardware Terminal,Small Business,13,659.82,5.0,8148.78
+ORD-10032,2025-11-16,Latin America,Brazil,Retail Store,Analytics Suite,Small Business,13,432.05,10.0,5054.99
+ORD-10479,2025-10-24,North America,United States,Enterprise Sales,Cloud Storage,Mid-Market,33,94.15,20.0,2485.56
+ORD-10398,2025-03-29,Europe,France,Partner Reseller,Consulting Services,Enterprise,2,882.71,10.0,1588.88
+ORD-10223,2025-07-20,Latin America,Brazil,Enterprise Sales,Hardware Terminal,Enterprise,33,1119.9,10.0,33261.03
+ORD-10017,2025-08-15,Latin America,Mexico,Online Direct,Cloud Storage,Small Business,29,98.13,0.0,2845.77
+ORD-10380,2025-03-20,Latin America,Brazil,Partner Reseller,Cloud Storage,Enterprise,35,210.14,20.0,5883.92
+ORD-10426,2025-07-01,Latin America,Mexico,Online Direct,Hardware Terminal,Small Business,21,841.93,10.0,15912.48
+ORD-10159,2025-08-01,Asia Pacific,Australia,Partner Reseller,Hardware Terminal,Enterprise,9,783.42,10.0,6345.7
+ORD-10121,2025-02-04,Asia Pacific,Japan,Online Direct,Consulting Services,Enterprise,25,1432.75,,35818.75
+ORD-10016,2025-02-01,Europe,Germany,Enterprise Sales,Analytics Suite,Mid-Market,23,455.2,0.0,10469.6
+ORD-10425,2025-06-21,North America,United States,Partner Reseller,Consulting Services,Enterprise,9,978.16,20.0,7042.75
+ORD-10009,2025-02-27,Latin America,Mexico,Retail Store,Hardware Terminal,Enterprise,8,938.1,10.0,6754.32
+ORD-10028,2025-05-17,Europe,United Kingdom,Enterprise Sales,Consulting Services,Enterprise,270,1251.97,5.0,321130.3
+ORD-10051,2025-08-18,Asia Pacific,Australia,,Cloud Storage,Small Business,27,155.62,15.0,3571.48
+ORD-10013,2025-08-13,Asia Pacific,Australia,Retail Store,Cloud Storage,Small Business,13,192.64,10.0,2253.89
+ORD-10322,2025-08-08,Asia Pacific,Australia,Enterprise Sales,Hardware Terminal,Mid-Market,20,947.03,10.0,17046.54
+ORD-10124,2025-08-14,Latin America,Mexico,Enterprise Sales,Hardware Terminal,Enterprise,22,627.64,15.0,11736.87
+ORD-10305,2025-11-12,Europe,Germany,Enterprise Sales,Analytics Suite,Mid-Market,14,583.9,0.0,8174.6
+ORD-10175,2025-07-14,North America,United States,Online Direct,Hardware Terminal,Small Business,38,967.21,5.0,34916.28
+ORD-10338,2025-07-29,Asia Pacific,Australia,Online Direct,Consulting Services,Mid-Market,15,1368.18,20.0,16418.16
+ORD-10109,2025-05-10,Asia Pacific,Singapore,Partner Reseller,Analytics Suite,Small Business,22,315.71,10.0,6251.06
+ORD-10376,2025-07-02,Latin America,Brazil,Online Direct,Cloud Storage,Enterprise,22,228.59,0.0,5028.98
+ORD-10173,2025-06-07,Europe,France,Enterprise Sales,Consulting Services,Small Business,21,1245.72,10.0,23544.11
+ORD-10054,2025-05-21,Europe,France,Partner Reseller,Analytics Suite,Mid-Market,15,430.74,5.0,6138.05
+ORD-10461,2025-03-24,Asia Pacific,Singapore,Online Direct,Consulting Services,Mid-Market,28,1169.92,10.0,29481.98
+ORD-10488,2025-06-21,North America,Canada,Partner Reseller,Analytics Suite,Mid-Market,35,514.34,20.0,14401.52
+ORD-10059,2025-08-06,Asia Pacific,Japan,Partner Reseller,Consulting Services,Enterprise,17,1256.92,5.0,20299.26
+ORD-10200,2025-06-16,Latin America,Mexico,Enterprise Sales,Cloud Storage,Small Business,5,170.26,10.0,766.17
+ORD-10491,2025-12-30,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Mid-Market,23,763.83,15.0,14932.88
+ORD-10339,2025-07-29,Asia Pacific,Japan,,Analytics Suite,Enterprise,34,292.81,10.0,8959.99
+ORD-10031,2025-03-01,Asia Pacific,Japan,Partner Reseller,Analytics Suite,Mid-Market,23,574.13,20.0,10563.99
+ORD-10008,2025-02-02,Latin America,Mexico,Enterprise Sales,Consulting Services,Enterprise,8,679.09,20.0,4346.18
+ORD-10358,2025-08-19,Asia Pacific,Singapore,Online Direct,Consulting Services,Enterprise,4,736.08,0.0,2944.32
+ORD-10311,2025-10-15,Latin America,Mexico,Enterprise Sales,Cloud Storage,Mid-Market,24,123.44,15.0,2518.18
+ORD-10404,2025-03-12,Europe,France,Partner Reseller,Hardware Terminal,Enterprise,14,915.88,5.0,12181.2
+ORD-10424,2025-11-12,Asia Pacific,Singapore,Partner Reseller,Hardware Terminal,Mid-Market,1,506.52,20.0,405.22
+ORD-10153,2025-03-31,Latin America,Mexico,Partner Reseller,Hardware Terminal,Enterprise,6,915.75,0.0,5494.5
+ORD-10356,2025-02-21,Europe,Germany,Enterprise Sales,Hardware Terminal,Enterprise,300,556.72,5.0,158665.2
+ORD-10393,2025-07-24,North America,United States,Retail Store,Cloud Storage,Enterprise,31,169.29,0.0,5247.99
+ORD-10482,2025-06-25,Asia Pacific,Singapore,Enterprise Sales,Analytics Suite,Enterprise,18,343.24,5.0,5869.4
+ORD-10399,2025-02-25,North America,Canada,Partner Reseller,Analytics Suite,Enterprise,5,441.57,10.0,1987.07
+ORD-10296,2025-06-24,North America,United States,Online Direct,Analytics Suite,Small Business,20,637.14,15.0,10831.38
+ORD-10123,2025-09-21,Latin America,Brazil,Online Direct,Consulting Services,Enterprise,3,1259.91,10.0,3401.76
+ORD-10306,2025-12-17,Europe,France,Retail Store,Cloud Storage,Small Business,19,189.33,15.0,3057.68
+ORD-10474,2025-05-26,North America,United States,Retail Store,Cloud Storage,,32,,20.0,
+ORD-10409,2025-07-27,Asia Pacific,Singapore,Enterprise Sales,Cloud Storage,Mid-Market,32,188.5,15.0,5127.2
+ORD-10319,2025-03-24,Europe,United Kingdom,Retail Store,Analytics Suite,Small Business,23,372.58,5.0,8140.87
+ORD-10118,2025-09-28,Asia Pacific,Singapore,Enterprise Sales,Consulting Services,Enterprise,6,557.29,20.0,2674.99
+ORD-10417,2025-04-17,Latin America,Brazil,Retail Store,Consulting Services,Enterprise,1,762.69,20.0,610.15
+ORD-10030,2025-03-01,Europe,Germany,Online Direct,Hardware Terminal,Small Business,26,936.43,0.0,24347.18
+ORD-10265,2025-09-22,Europe,Germany,Retail Store,Hardware Terminal,Mid-Market,6,562.83,15.0,2870.43
+ORD-10203,2025-08-19,Europe,France,Enterprise Sales,Consulting Services,Small Business,12,1044.97,10.0,11285.68
+ORD-10351,2025-02-24,Europe,Germany,Enterprise Sales,Cloud Storage,Enterprise,15,108.46,5.0,1545.55
+ORD-10369,2025-05-20,Asia Pacific,Singapore,Partner Reseller,Consulting Services,Enterprise,12,664.33,15.0,6776.17
+ORD-10326,2025-09-21,Asia Pacific,Japan,Online Direct,Consulting Services,Enterprise,16,1311.66,5.0,19937.23
+ORD-10144,2025-11-12,North America,United States,Partner Reseller,Consulting Services,Enterprise,33,667.2,15.0,18714.96
+ORD-10049,2025-05-23,Europe,Germany,Partner Reseller,Consulting Services,Small Business,38,784.24,0.0,29801.12
+ORD-10057,2025-01-31,North America,Canada,Enterprise Sales,Consulting Services,Mid-Market,20,1322.75,20.0,21164.0
+ORD-10129,2025-03-02,North America,United States,Retail Store,Hardware Terminal,Enterprise,8,439.69,20.0,2814.02
+ORD-10040,2025-08-04,North America,United States,Retail Store,Cloud Storage,Enterprise,27,142.25,5.0,3648.71
+ORD-10056,2025-05-08,Latin America,Brazil,Retail Store,Consulting Services,Small Business,4,678.07,0.0,2712.28
+ORD-10027,2025-03-21,Europe,United Kingdom,Online Direct,Hardware Terminal,Enterprise,7,688.8,20.0,3857.28
+ORD-10239,2025-08-10,North America,United States,Enterprise Sales,Consulting Services,Enterprise,22,651.5,20.0,11466.4
+ORD-10463,2025-02-22,Latin America,Brazil,Online Direct,Cloud Storage,Mid-Market,14,176.3,10.0,2221.38
+ORD-10421,2025-11-16,North America,United States,Online Direct,Consulting Services,Small Business,19,928.62,20.0,14115.02
+ORD-10125,2025-04-03,Latin America,Mexico,Retail Store,Consulting Services,Small Business,18,1269.04,20.0,18274.18
+ORD-10384,2025-04-09,North America,Canada,Online Direct,Hardware Terminal,Enterprise,34,493.81,5.0,15950.06
+ORD-10073,2025-08-16,Latin America,Brazil,Enterprise Sales,Hardware Terminal,Small Business,6,749.82,0.0,4498.92
+ORD-10259,2025-09-15,North America,Canada,Retail Store,Consulting Services,Enterprise,31,811.96,0.0,25170.76
+ORD-10036,2025-09-11,Europe,United Kingdom,Enterprise Sales,Consulting Services,Enterprise,30,917.14,15.0,23387.07
+ORD-10300,2025-04-01,Latin America,Mexico,Enterprise Sales,Consulting Services,,4,1043.44,20.0,3339.01
+ORD-10037,2025-05-08,Latin America,Brazil,Online Direct,Analytics Suite,Enterprise,12,603.6,20.0,5794.56
+ORD-10091,2025-05-31,Latin America,Brazil,Partner Reseller,Cloud Storage,Mid-Market,38,165.48,20.0,5030.59
+ORD-10456,2025-02-19,Latin America,Mexico,Enterprise Sales,Consulting Services,,29,887.62,0.0,25740.98
+ORD-10137,2025-08-01,Latin America,Brazil,Partner Reseller,Hardware Terminal,Small Business,26,646.05,15.0,14277.7
+ORD-10220,2025-02-06,Asia Pacific,Japan,Enterprise Sales,Consulting Services,Enterprise,16,990.35,20.0,12676.48
+ORD-10236,2025-01-26,North America,United States,Partner Reseller,Analytics Suite,Mid-Market,10,325.57,20.0,2604.56
+ORD-10328,2025-11-21,Europe,France,Partner Reseller,Consulting Services,Mid-Market,3,576.31,20.0,1383.14
+ORD-10179,2025-09-26,North America,Canada,Partner Reseller,Analytics Suite,Small Business,28,604.41,0.0,16923.48
+ORD-10481,2025-11-20,North America,Canada,Online Direct,Consulting Services,Small Business,30,702.04,5.0,20008.14
+ORD-10388,2025-12-20,Latin America,Brazil,Partner Reseller,Analytics Suite,Mid-Market,1,407.13,0.0,407.13
+ORD-10078,2025-11-18,North America,Canada,Partner Reseller,Cloud Storage,Mid-Market,15,180.04,5.0,2565.57
+ORD-10205,2025-10-09,Latin America,Mexico,Online Direct,Cloud Storage,Mid-Market,15,163.71,15.0,2087.3
+ORD-10480,2025-04-23,Asia Pacific,Singapore,Partner Reseller,Cloud Storage,Mid-Market,15,91.18,15.0,1162.55
+ORD-10212,2025-03-08,Asia Pacific,Japan,Retail Store,Cloud Storage,Enterprise,32,119.31,20.0,3054.34
+ORD-10081,2025-08-21,North America,United States,Enterprise Sales,Consulting Services,Small Business,24,622.18,0.0,14932.32
+ORD-10470,2025-01-08,Europe,France,Online Direct,Analytics Suite,Mid-Market,2,473.78,5.0,900.18
+ORD-10298,2025-02-24,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Enterprise,11,794.24,15.0,7426.14
+ORD-10352,2025-05-21,North America,United States,Retail Store,Analytics Suite,Small Business,3,620.72,20.0,1489.73
+ORD-10302,2025-11-20,Latin America,Mexico,Retail Store,Cloud Storage,Small Business,33,124.32,20.0,3282.05
+ORD-10442,2025-06-26,Europe,Germany,Retail Store,Consulting Services,Small Business,21,812.76,15.0,14507.77
+ORD-10451,2025-01-14,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Mid-Market,38,548.5,20.0,16674.4
+ORD-10289,2025-02-17,North America,United States,Online Direct,Analytics Suite,Small Business,11,418.18,10.0,4139.98
+ORD-10047,2025-09-30,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Mid-Market,8,600.53,,4804.24
+ORD-10161,2025-08-21,Europe,United Kingdom,Retail Store,Analytics Suite,Small Business,38,480.64,0.0,18264.32
+ORD-10197,2025-09-05,Latin America,Brazil,Online Direct,Analytics Suite,Small Business,10,425.85,20.0,3406.8
+ORD-10050,2025-11-02,Latin America,Brazil,Retail Store,Hardware Terminal,Mid-Market,12,790.54,10.0,8537.83
+ORD-10255,2025-07-04,Europe,Germany,Partner Reseller,Hardware Terminal,Enterprise,4,718.61,0.0,2874.44
+ORD-10020,2025-07-26,North America,Canada,Retail Store,Cloud Storage,Small Business,6,215.47,5.0,1228.18
+ORD-10400,2025-04-06,North America,Canada,Retail Store,Cloud Storage,Small Business,7,224.14,0.0,1568.98
+ORD-10136,2025-10-20,Europe,France,Partner Reseller,Analytics Suite,Enterprise,6,307.73,5.0,1754.06
+ORD-10231,2025-02-23,Europe,United Kingdom,Online Direct,Cloud Storage,Small Business,1,,10.0,
+ORD-10402,2025-10-12,Asia Pacific,Singapore,Enterprise Sales,Hardware Terminal,Small Business,17,1087.79,0.0,18492.43
+ORD-10370,2025-01-05,Latin America,Brazil,Enterprise Sales,Analytics Suite,Enterprise,12,669.21,15.0,6825.94
+ORD-10240,2025-11-14,Latin America,Mexico,Retail Store,Cloud Storage,Enterprise,18,121.18,,2181.24
+ORD-10386,2025-07-10,Europe,France,Partner Reseller,Cloud Storage,Small Business,29,229.03,10.0,5977.68
+ORD-10108,2025-07-10,North America,Canada,Online Direct,Cloud Storage,Small Business,29,238.51,10.0,6225.11
+ORD-10093,2025-03-08,Latin America,Mexico,Partner Reseller,Cloud Storage,Mid-Market,5,90.05,10.0,405.23
+ORD-10070,2025-09-11,Latin America,Brazil,Retail Store,Analytics Suite,Mid-Market,25,440.57,5.0,10463.54
+ORD-10279,2025-10-01,Europe,Germany,Online Direct,Cloud Storage,Small Business,28,141.56,0.0,3963.68
+ORD-10475,2025-11-02,Latin America,Mexico,Enterprise Sales,Cloud Storage,Small Business,29,142.99,0.0,4146.71
+ORD-10472,2025-06-14,Europe,United Kingdom,Retail Store,Hardware Terminal,Small Business,26,666.42,5.0,16460.57
+ORD-10346,2025-04-26,Europe,France,Online Direct,Analytics Suite,Small Business,36,646.85,10.0,20957.94
+ORD-10385,2025-03-27,Europe,France,Enterprise Sales,Consulting Services,Small Business,37,865.75,0.0,32032.75
+ORD-10225,2025-05-18,North America,United States,Enterprise Sales,Consulting Services,Small Business,34,1252.52,5.0,40456.4
+ORD-10487,2025-11-18,Latin America,Brazil,Retail Store,Cloud Storage,Mid-Market,12,205.33,0.0,2463.96
+ORD-10082,2025-06-17,Asia Pacific,Australia,Partner Reseller,Consulting Services,Mid-Market,7,1154.1,20.0,6462.96
+ORD-10038,2025-09-01,North America,Canada,Retail Store,Hardware Terminal,Mid-Market,33,744.32,5.0,23334.43
+ORD-10485,2025-05-04,Latin America,Brazil,Retail Store,Analytics Suite,Mid-Market,31,605.79,15.0,15962.57
+ORD-10324,2025-01-10,Asia Pacific,Singapore,Enterprise Sales,Analytics Suite,Enterprise,35,366.61,0.0,12831.35
+ORD-10042,2025-10-01,Europe,Germany,Retail Store,Consulting Services,Mid-Market,26,1199.01,20.0,24939.41
+ORD-10067,2025-09-18,Europe,Germany,Partner Reseller,Hardware Terminal,Mid-Market,31,605.24,20.0,15009.95
+ORD-10217,2025-08-14,Asia Pacific,Singapore,Enterprise Sales,Consulting Services,Enterprise,10,602.25,5.0,5721.38
+ORD-10005,2025-10-01,North America,Canada,Partner Reseller,Cloud Storage,Enterprise,18,190.8,5.0,3262.68
+ORD-10471,2025-11-12,Europe,France,Partner Reseller,Analytics Suite,Enterprise,38,314.94,20.0,9574.18
+ORD-10188,2025-12-17,North America,Canada,Online Direct,Hardware Terminal,Enterprise,36,1107.96,5.0,37892.23
+ORD-10132,2025-09-27,Europe,Germany,Partner Reseller,Consulting Services,Small Business,9,1096.87,15.0,8391.06
+ORD-10192,2025-01-14,Latin America,Brazil,Partner Reseller,Consulting Services,Small Business,13,1078.93,20.0,11220.87
+ORD-10266,2025-03-30,Asia Pacific,Japan,Enterprise Sales,Analytics Suite,Small Business,26,342.9,0.0,8915.4
+ORD-10361,2025-07-05,Latin America,Brazil,Partner Reseller,Cloud Storage,Small Business,19,192.22,15.0,3104.35
+ORD-10133,2025-11-24,Latin America,Mexico,Online Direct,Cloud Storage,Small Business,5,149.25,20.0,597.0
+ORD-10224,2025-03-03,North America,Canada,Enterprise Sales,Analytics Suite,Mid-Market,8,466.82,5.0,3547.83
+ORD-10247,2025-07-11,Asia Pacific,Australia,Partner Reseller,Analytics Suite,Small Business,10,592.0,0.0,5920.0
+ORD-10186,2025-06-07,Asia Pacific,Japan,Online Direct,Hardware Terminal,Small Business,10,982.14,0.0,9821.4
+ORD-10035,2025-04-26,Europe,France,Enterprise Sales,Analytics Suite,Small Business,22,326.42,10.0,6463.12
+ORD-10282,2025-01-12,Latin America,Brazil,Retail Store,Hardware Terminal,Enterprise,26,434.53,5.0,10732.89
+ORD-10142,2025-05-24,Asia Pacific,Singapore,Retail Store,Analytics Suite,Enterprise,24,505.76,20.0,9710.59
+ORD-10062,2025-08-12,Europe,France,Online Direct,Hardware Terminal,Enterprise,31,814.41,20.0,20197.37
+ORD-10015,2025-08-31,North America,United States,Online Direct,Cloud Storage,Mid-Market,14,163.97,20.0,1836.46
+ORD-10126,2025-11-11,Asia Pacific,Singapore,Partner Reseller,Hardware Terminal,Small Business,28,546.65,10.0,13775.58
+ORD-10286,2025-06-19,Europe,France,Partner Reseller,Cloud Storage,Mid-Market,19,101.46,15.0,1638.58
+ORD-10092,2025-06-10,Latin America,Mexico,Online Direct,Cloud Storage,Enterprise,27,130.92,0.0,3534.84
+ORD-10214,2025-01-27,Europe,France,Partner Reseller,Cloud Storage,Mid-Market,6,183.01,5.0,1043.16
+ORD-10318,2025-01-06,Europe,France,Retail Store,Hardware Terminal,Enterprise,20,934.74,10.0,16825.32
+ORD-10064,2025-07-31,North America,Canada,Partner Reseller,Hardware Terminal,Mid-Market,33,,15.0,
+ORD-10242,2025-01-14,North America,Canada,Partner Reseller,Consulting Services,Mid-Market,23,1370.54,5.0,29946.3
+ORD-10154,2025-06-21,Latin America,Brazil,Online Direct,Consulting Services,Enterprise,19,,0.0,
+ORD-10135,2025-03-20,North America,Canada,Partner Reseller,Cloud Storage,Small Business,35,90.42,20.0,2531.76
+ORD-10452,2025-03-31,Asia Pacific,Singapore,Online Direct,Hardware Terminal,Small Business,18,629.17,20.0,9060.05
+ORD-10002,2025-06-24,Europe,France,Enterprise Sales,Consulting Services,Small Business,18,,15.0,
+ORD-10014,2025-04-28,Latin America,Brazil,Online Direct,Hardware Terminal,Small Business,15,,0.0,
+ORD-10115,2025-05-26,Europe,United Kingdom,Enterprise Sales,Hardware Terminal,Mid-Market,24,841.45,0.0,20194.8
+ORD-10238,2025-05-13,North America,United States,Enterprise Sales,Cloud Storage,Mid-Market,24,188.24,20.0,3614.21
+ORD-10253,2025-10-08,Europe,United Kingdom,Online Direct,Hardware Terminal,Mid-Market,7,476.39,0.0,3334.73
+ORD-10308,2025-01-21,Europe,France,Partner Reseller,Consulting Services,Small Business,5,710.15,15.0,3018.14
+ORD-10408,2025-01-08,Latin America,Brazil,Retail Store,Hardware Terminal,Mid-Market,32,780.12,15.0,21219.26
+ORD-10429,2025-06-24,Europe,United Kingdom,Online Direct,Cloud Storage,Mid-Market,33,79.11,5.0,2480.1
+ORD-10343,2025-11-11,Europe,Germany,Retail Store,Analytics Suite,Enterprise,24,321.22,15.0,6552.89
+ORD-10284,2025-06-04,North America,United States,Retail Store,Consulting Services,Small Business,17,971.7,0.0,16518.9
+ORD-10389,2025-05-12,Asia Pacific,Australia,Enterprise Sales,Analytics Suite,Mid-Market,10,343.98,5.0,3267.81
+ORD-10196,2025-01-13,North America,United States,Enterprise Sales,Cloud Storage,Mid-Market,30,202.44,10.0,5465.88
+ORD-10096,2025-03-14,North America,Canada,Partner Reseller,Hardware Terminal,Mid-Market,1,557.87,0.0,557.87
+ORD-10103,2025-05-01,Europe,Germany,Online Direct,Analytics Suite,Enterprise,23,426.93,5.0,9328.42
+ORD-10071,2025-12-02,North America,United States,Partner Reseller,Analytics Suite,Mid-Market,7,495.12,15.0,2945.96
+ORD-10465,2025-10-04,Asia Pacific,Japan,Retail Store,Analytics Suite,Mid-Market,31,460.06,0.0,14261.86
+ORD-10237,2025-03-04,Asia Pacific,Singapore,Enterprise Sales,Analytics Suite,Mid-Market,36,581.75,5.0,19895.85
+ORD-10285,2025-09-12,Latin America,Brazil,Partner Reseller,Cloud Storage,Enterprise,33,193.6,0.0,6388.8
+ORD-10439,2025-12-22,Europe,Germany,Partner Reseller,Cloud Storage,Small Business,28,204.41,20.0,4578.78
+ORD-10315,2025-02-06,Latin America,Brazil,Enterprise Sales,Analytics Suite,Mid-Market,3,324.13,20.0,777.91
+ORD-10140,2025-07-21,Asia Pacific,Australia,Enterprise Sales,Cloud Storage,Small Business,30,157.3,,4719.0
+ORD-10210,2025-07-26,Europe,France,Enterprise Sales,Consulting Services,Small Business,18,1111.31,0.0,20003.58
+ORD-10004,2025-04-30,North America,Canada,Partner Reseller,Hardware Terminal,Small Business,5,454.83,0.0,2274.15
+ORD-10046,2025-07-23,Asia Pacific,Singapore,Online Direct,Cloud Storage,Enterprise,38,79.24,15.0,2559.45
+ORD-10193,2025-08-05,Latin America,Brazil,Partner Reseller,Analytics Suite,Mid-Market,32,344.28,5.0,10466.11
+ORD-10303,2025-06-30,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Enterprise,12,802.96,0.0,9635.52
+ORD-10034,2025-08-15,Europe,France,Retail Store,Analytics Suite,Enterprise,28,596.45,15.0,14195.51
+ORD-10483,2025-05-23,Europe,Germany,Enterprise Sales,Cloud Storage,Small Business,32,217.26,15.0,5909.47
+ORD-10269,2025-09-20,North America,Canada,Online Direct,Cloud Storage,Enterprise,15,181.82,15.0,2318.2
+ORD-10244,2025-10-31,Europe,France,Online Direct,Cloud Storage,Mid-Market,23,229.31,5.0,5010.42
+ORD-10466,2025-07-07,Europe,United Kingdom,Retail Store,Analytics Suite,Mid-Market,22,555.92,0.0,12230.24
+ORD-10107,2025-08-19,Latin America,Mexico,Online Direct,Consulting Services,Small Business,13,832.59,0.0,10823.67
+ORD-10074,2025-10-17,Europe,France,Online Direct,Analytics Suite,Enterprise,19,429.8,15.0,6941.27
+ORD-10323,2025-07-03,Europe,United Kingdom,Enterprise Sales,Consulting Services,Mid-Market,9,1158.42,15.0,8861.91
+ORD-10307,2025-10-07,Asia Pacific,Australia,Partner Reseller,Cloud Storage,Mid-Market,15,225.4,20.0,2704.8
+ORD-10301,2025-05-21,Europe,France,Online Direct,Consulting Services,Small Business,21,998.74,5.0,19924.86
+ORD-10129,2025-03-02,North America,United States,Retail Store,Hardware Terminal,Enterprise,8,439.69,20.0,2814.02
+ORD-10320,2025-08-25,Europe,United Kingdom,Partner Reseller,Cloud Storage,Small Business,37,215.62,20.0,6382.35
+ORD-10218,2025-07-16,Asia Pacific,Australia,Enterprise Sales,Consulting Services,Mid-Market,14,618.89,20.0,6931.57
+ORD-10410,2025-10-03,North America,Canada,Retail Store,Analytics Suite,Mid-Market,30,612.53,20.0,14700.72
+ORD-10454,2025-10-23,Europe,France,Enterprise Sales,Consulting Services,Mid-Market,25,756.53,5.0,17967.59
+ORD-10382,2025-01-07,North America,Canada,Online Direct,Consulting Services,Small Business,38,772.9,0.0,29370.2
+ORD-10213,2025-08-08,Latin America,Mexico,Online Direct,Analytics Suite,Mid-Market,2,338.45,0.0,676.9
+ORD-10468,2025-10-04,Asia Pacific,Singapore,Retail Store,Cloud Storage,Enterprise,2,193.76,0.0,387.52
+ORD-10111,2025-04-09,Asia Pacific,Japan,Online Direct,Consulting Services,Enterprise,24,821.07,15.0,16749.83
+ORD-10349,2025-01-05,Latin America,Brazil,Partner Reseller,Analytics Suite,Enterprise,15,602.06,20.0,7224.72
+ORD-10420,2025-11-10,Latin America,Brazil,Online Direct,Hardware Terminal,Enterprise,18,670.2,5.0,11460.42
+ORD-10350,2025-12-16,Asia Pacific,Japan,Retail Store,Hardware Terminal,Enterprise,31,658.54,5.0,19394.0
+ORD-10371,2025-02-11,Europe,United Kingdom,Retail Store,Cloud Storage,Mid-Market,32,239.66,10.0,6902.21
+ORD-10180,2025-06-03,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Mid-Market,6,703.52,5.0,4010.06
+ORD-10415,2025-05-28,Asia Pacific,Australia,Enterprise Sales,Cloud Storage,Enterprise,4,144.23,15.0,490.38
+ORD-10448,2025-03-14,Asia Pacific,Singapore,Partner Reseller,Analytics Suite,Small Business,31,564.9,0.0,17511.9
+ORD-10007,2025-10-26,Asia Pacific,Japan,Retail Store,Consulting Services,Enterprise,16,1217.94,15.0,16563.98
+ORD-10413,2025-03-05,Latin America,Mexico,Enterprise Sales,Consulting Services,Small Business,13,1343.12,5.0,16587.53
+ORD-10198,2025-05-05,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Enterprise,8,437.16,5.0,3322.42
+ORD-10423,2025-04-14,Latin America,Brazil,Enterprise Sales,Consulting Services,Mid-Market,23,1049.98,,24149.54
+ORD-10219,2025-12-04,Asia Pacific,Singapore,Enterprise Sales,Cloud Storage,Enterprise,16,166.31,0.0,2660.96
+ORD-10385,2025-03-27,Europe,France,Enterprise Sales,Consulting Services,Small Business,37,865.75,0.0,32032.75
+ORD-10204,2025-12-30,North America,Canada,Retail Store,Cloud Storage,Mid-Market,36,158.4,15.0,4847.04
+ORD-10185,2025-11-13,Asia Pacific,Japan,Retail Store,Consulting Services,Small Business,25,932.98,0.0,23324.5
+ORD-10392,2025-08-17,North America,Canada,Online Direct,Hardware Terminal,Enterprise,21,801.83,15.0,14312.67
+ORD-10262,2025-05-16,Latin America,Brazil,Enterprise Sales,Analytics Suite,Small Business,7,596.44,15.0,3548.82
+ORD-10310,2025-03-23,North America,Canada,Partner Reseller,Analytics Suite,Mid-Market,34,375.79,20.0,10221.49
+ORD-10309,2025-06-15,Latin America,Mexico,Enterprise Sales,Cloud Storage,Mid-Market,1,129.54,5.0,123.06
+ORD-10416,2025-11-08,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Mid-Market,1,468.87,0.0,468.87
+ORD-10252,2025-11-30,Latin America,Mexico,Retail Store,Consulting Services,Mid-Market,35,881.57,20.0,24683.96
+ORD-10359,2025-11-29,Asia Pacific,Singapore,Partner Reseller,Hardware Terminal,Enterprise,23,1079.2,20.0,19857.28
+ORD-10202,2025-11-02,Asia Pacific,Australia,Enterprise Sales,Hardware Terminal,Mid-Market,8,559.11,15.0,3801.95
+ORD-10263,2025-06-19,Latin America,Mexico,Retail Store,Analytics Suite,Mid-Market,10,531.12,15.0,4514.52
+ORD-10045,2025-08-27,North America,United States,Enterprise Sales,Cloud Storage,Small Business,10,114.36,5.0,1086.42
+ORD-10344,2025-04-10,Asia Pacific,Australia,Online Direct,Cloud Storage,Mid-Market,1,108.28,10.0,97.45
+ORD-10347,2025-09-20,Europe,Germany,Online Direct,Hardware Terminal,Small Business,7,844.56,0.0,5911.92
+ORD-10366,2025-05-27,Europe,United Kingdom,Partner Reseller,Consulting Services,Mid-Market,1,540.08,10.0,486.07
+ORD-10276,2025-01-28,North America,United States,Partner Reseller,Consulting Services,Mid-Market,24,777.11,15.0,15853.04
+ORD-10043,2025-06-17,North America,Canada,Online Direct,Analytics Suite,Enterprise,30,360.87,15.0,9202.18
+ORD-10490,2025-06-14,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Small Business,38,629.74,5.0,22733.61
+ORD-10101,2025-07-27,Latin America,Brazil,Retail Store,Analytics Suite,Small Business,28,513.63,0.0,14381.64
+ORD-10143,2025-07-25,North America,United States,Retail Store,Hardware Terminal,Mid-Market,36,1133.6,20.0,32647.68
+ORD-10114,2025-08-03,Europe,Germany,Retail Store,Cloud Storage,Small Business,29,151.18,20.0,3507.38
+ORD-10270,2025-08-05,North America,United States,Enterprise Sales,Cloud Storage,Enterprise,15,116.64,10.0,1574.64
+ORD-10299,2025-03-05,Asia Pacific,Australia,Online Direct,Consulting Services,Enterprise,22,638.07,20.0,11230.03
+ORD-10100,2025-02-06,Asia Pacific,Singapore,Retail Store,Consulting Services,Mid-Market,35,1180.34,10.0,37180.71
+ORD-10329,2025-04-25,Asia Pacific,Australia,Enterprise Sales,Consulting Services,Mid-Market,38,1134.54,15.0,36645.64
+ORD-10312,2025-07-17,North America,United States,Retail Store,Cloud Storage,Small Business,16,233.22,0.0,3731.52
+ORD-10029,2025-12-04,Europe,France,Online Direct,Consulting Services,Mid-Market,23,817.72,0.0,18807.56
+ORD-10476,2025-11-13,Europe,France,Online Direct,Hardware Terminal,Enterprise,36,599.09,0.0,21567.24
+ORD-10048,2025-12-29,Latin America,Mexico,Partner Reseller,Analytics Suite,Mid-Market,7,459.07,15.0,2731.47
+ORD-10183,2025-06-19,North America,United States,Retail Store,Analytics Suite,Small Business,16,511.01,20.0,6540.93
+ORD-10229,2025-01-05,North America,United States,Online Direct,Consulting Services,Mid-Market,19,1243.91,15.0,20089.15
+ORD-10113,2025-04-30,Latin America,Brazil,Enterprise Sales,Consulting Services,Mid-Market,16,1422.33,15.0,19343.69
+ORD-10445,2025-11-28,Europe,Germany,Retail Store,Hardware Terminal,Enterprise,19,1178.07,0.0,22383.33
+ORD-10206,2025-06-02,North America,United States,Partner Reseller,Analytics Suite,Mid-Market,35,375.23,5.0,12476.4
+ORD-10406,2025-03-19,Asia Pacific,Japan,Partner Reseller,Consulting Services,Mid-Market,29,1218.5,10.0,31802.85
+ORD-10158,2025-12-18,Asia Pacific,Singapore,Online Direct,Hardware Terminal,Small Business,16,467.21,15.0,6354.06
+ORD-10438,2025-05-05,Europe,France,Online Direct,Hardware Terminal,Enterprise,20,824.89,20.0,13198.24
+ORD-10283,2025-12-01,Europe,United Kingdom,Online Direct,Consulting Services,Mid-Market,35,1107.05,0.0,38746.75
+ORD-10348,2025-12-15,Asia Pacific,Australia,Partner Reseller,Consulting Services,Small Business,31,1240.67,15.0,32691.65
+ORD-10072,2025-06-12,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Mid-Market,6,1067.34,15.0,5443.43
+ORD-10021,2025-05-03,North America,United States,Online Direct,Analytics Suite,Small Business,37,493.89,10.0,16446.54
+ORD-10246,2025-03-08,Asia Pacific,Japan,Online Direct,Analytics Suite,Enterprise,2,,5.0,
+ORD-10375,2025-10-25,Europe,United Kingdom,Retail Store,Hardware Terminal,,18,864.37,0.0,15558.66
+ORD-10058,2025-08-29,North America,United States,Partner Reseller,Analytics Suite,Enterprise,36,,20.0,
+ORD-10353,2025-01-17,Latin America,Brazil,Partner Reseller,Consulting Services,Small Business,9,589.27,20.0,4242.74
+ORD-10174,2025-07-31,Asia Pacific,Singapore,Retail Store,Consulting Services,Small Business,31,1233.08,10.0,34402.93
+ORD-10227,2025-07-06,Europe,Germany,Online Direct,Analytics Suite,Small Business,1,307.17,15.0,261.09
+ORD-10374,2025-01-27,Latin America,Mexico,Enterprise Sales,Analytics Suite,Small Business,34,337.64,10.0,10331.78
+ORD-10290,2025-02-27,Asia Pacific,Singapore,Retail Store,Consulting Services,Mid-Market,25,1167.81,5.0,27735.49
+ORD-10414,2025-03-29,North America,United States,Partner Reseller,Analytics Suite,Mid-Market,33,528.71,0.0,17447.43
+ORD-10435,2025-02-19,Latin America,Mexico,Enterprise Sales,Analytics Suite,Mid-Market,37,341.4,15.0,10737.03
+ORD-10294,2025-01-26,North America,United States,Enterprise Sales,Consulting Services,Enterprise,5,1223.8,10.0,5507.1
+ORD-10387,2025-08-18,Latin America,Mexico,Partner Reseller,Cloud Storage,Enterprise,25,201.34,15.0,4278.47
+ORD-10149,2025-06-28,Latin America,Brazil,Partner Reseller,Hardware Terminal,Mid-Market,19,955.72,15.0,15434.88
+ORD-10451,2025-01-14,Europe,United Kingdom,Partner Reseller,Hardware Terminal,Mid-Market,38,548.5,20.0,16674.4
+ORD-10152,2025-07-28,Europe,France,Online Direct,Consulting Services,Mid-Market,7,1159.88,5.0,7713.2
+ORD-10362,2025-07-23,Latin America,Mexico,Online Direct,Cloud Storage,Small Business,17,230.17,5.0,3717.25
+ORD-10332,2025-03-17,Europe,France,Retail Store,Analytics Suite,Enterprise,37,521.02,20.0,15422.19
+ORD-10170,2025-05-11,Europe,United Kingdom,Enterprise Sales,Consulting Services,Small Business,27,1420.69,5.0,36440.7
+ORD-10260,2025-04-14,Europe,United Kingdom,Retail Store,Cloud Storage,Enterprise,14,208.4,15.0,2479.96
+ORD-10280,2025-12-22,Europe,France,Online Direct,Hardware Terminal,Small Business,13,,5.0,
+ORD-10379,2025-11-23,Asia Pacific,Singapore,Partner Reseller,Cloud Storage,Enterprise,29,123.79,0.0,3589.91
+ORD-10003,2025-10-02,Asia Pacific,Japan,Partner Reseller,Analytics Suite,Enterprise,23,620.52,15.0,12131.17
+ORD-10080,2025-08-28,Europe,France,Partner Reseller,Hardware Terminal,Mid-Market,31,1155.21,0.0,35811.51
+ORD-10164,2025-07-21,Latin America,Mexico,Retail Store,Consulting Services,Small Business,35,661.02,20.0,18508.56
+ORD-10467,2025-11-19,Asia Pacific,Japan,Partner Reseller,Cloud Storage,Enterprise,25,184.02,0.0,4600.5
+ORD-10075,2025-08-27,Europe,United Kingdom,Retail Store,Cloud Storage,Small Business,10,113.31,0.0,1133.1
+ORD-10394,2025-05-05,Latin America,Brazil,Retail Store,Cloud Storage,Small Business,37,107.36,5.0,3773.7
+ORD-10256,2025-06-07,North America,Canada,Retail Store,Cloud Storage,Enterprise,11,180.3,0.0,1983.3
+ORD-10208,2025-05-29,Latin America,Brazil,Enterprise Sales,Cloud Storage,Small Business,23,162.83,10.0,3370.58
+ORD-10013,2025-08-13,Asia Pacific,Australia,Retail Store,Cloud Storage,Small Business,13,192.64,10.0,2253.89
+ORD-10063,2025-10-09,Latin America,Brazil,Retail Store,Hardware Terminal,Enterprise,11,670.65,15.0,6270.58
+ORD-10155,2025-11-28,Asia Pacific,Singapore,Retail Store,Cloud Storage,Mid-Market,18,106.81,15.0,1634.19
+ORD-10274,2025-09-17,Latin America,Mexico,Enterprise Sales,Hardware Terminal,Enterprise,35,905.12,10.0,28511.28
+ORD-10084,2025-12-02,Europe,France,Retail Store,Hardware Terminal,Small Business,35,738.54,15.0,21971.56
+ORD-10277,2025-07-29,North America,Canada,Online Direct,Consulting Services,Mid-Market,4,1332.47,10.0,4796.89
+ORD-10230,2025-05-06,Asia Pacific,Japan,Partner Reseller,Cloud Storage,Small Business,32,239.63,20.0,6134.53
+ORD-10455,2025-04-30,Asia Pacific,Japan,Online Direct,Analytics Suite,Mid-Market,31,407.53,20.0,10106.74
+ORD-10450,2025-05-29,Asia Pacific,Australia,Retail Store,Consulting Services,Mid-Market,37,1207.77,10.0,40218.74
+ORD-10177,2025-02-04,Latin America,Brazil,Online Direct,Analytics Suite,Enterprise,4,588.09,5.0,2234.74
+ORD-10486,2025-03-24,North America,United States,Retail Store,Cloud Storage,Mid-Market,16,181.86,10.0,2618.78
+ORD-10473,2025-10-25,Europe,United Kingdom,Partner Reseller,Analytics Suite,Enterprise,27,355.54,5.0,9119.6
+ORD-10018,2025-03-26,North America,United States,Online Direct,Analytics Suite,Enterprise,11,448.5,0.0,4933.5
+ORD-10437,2025-10-22,Asia Pacific,Singapore,Online Direct,Analytics Suite,Mid-Market,31,469.88,20.0,11653.02
+ORD-10288,2025-08-07,Europe,Germany,Partner Reseller,Hardware Terminal,Enterprise,12,1084.35,10.0,11710.98
+ORD-10106,2025-09-17,North America,Canada,Online Direct,Analytics Suite,Mid-Market,5,541.42,20.0,2165.68
+ORD-10095,2025-10-15,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Enterprise,279,334.81,15.0,79400.19
+ORD-10190,2025-06-18,Asia Pacific,Japan,Retail Store,Cloud Storage,Enterprise,20,76.12,15.0,1294.04
+ORD-10458,2025-12-17,Europe,France,Enterprise Sales,Hardware Terminal,Small Business,1,,0.0,
+ORD-10226,2025-09-13,North America,United States,Retail Store,Hardware Terminal,Mid-Market,37,896.92,0.0,33186.04
+ORD-10065,2025-03-04,North America,United States,Retail Store,Consulting Services,Enterprise,18,1039.79,15.0,15908.79
+ORD-10295,2025-09-12,Europe,France,Retail Store,Cloud Storage,Mid-Market,37,148.94,0.0,5510.78
+ORD-10163,2025-07-11,North America,Canada,Online Direct,Analytics Suite,Enterprise,31,302.38,15.0,7967.71
+ORD-10022,2025-10-03,Asia Pacific,Singapore,Partner Reseller,Consulting Services,Enterprise,1,957.04,0.0,957.04
+ORD-10060,2025-03-05,North America,United States,Partner Reseller,Cloud Storage,Enterprise,20,173.18,15.0,2944.06
+ORD-10122,2025-12-23,Asia Pacific,Japan,Online Direct,Hardware Terminal,Mid-Market,35,677.3,15.0,20149.67
+ORD-10444,2025-12-06,North America,Canada,Enterprise Sales,Consulting Services,Mid-Market,21,1187.71,5.0,23694.81
+ORD-10079,2025-04-13,North America,United States,Retail Store,Analytics Suite,Small Business,9,325.15,5.0,2780.03
+ORD-10407,2025-02-10,Europe,United Kingdom,Online Direct,Hardware Terminal,Small Business,15,873.23,,13098.45
+ORD-10342,2025-02-16,Latin America,Brazil,Retail Store,Hardware Terminal,Small Business,4,542.16,,2168.64
+ORD-10355,2025-08-06,Latin America,Brazil,Partner Reseller,Cloud Storage,Enterprise,18,152.77,15.0,2337.38
+ORD-10363,2025-02-13,North America,United States,Retail Store,Analytics Suite,Mid-Market,34,588.35,5.0,19003.71
+ORD-10430,2025-03-01,Latin America,Mexico,Enterprise Sales,Analytics Suite,Small Business,9,370.02,20.0,2664.14
+ORD-10090,2025-09-09,North America,Canada,Online Direct,Hardware Terminal,Enterprise,4,1178.93,0.0,4715.72
+ORD-10094,2025-09-17,North America,Canada,Retail Store,Hardware Terminal,Mid-Market,4,1155.98,20.0,3699.14
+ORD-10147,2025-08-30,Europe,United Kingdom,Online Direct,Cloud Storage,Mid-Market,27,99.99,20.0,2159.78
+ORD-10275,2025-12-02,Asia Pacific,Japan,Enterprise Sales,Hardware Terminal,Enterprise,17,971.14,10.0,14858.44
+ORD-10365,2025-09-04,Latin America,Mexico,Enterprise Sales,Cloud Storage,Mid-Market,37,146.77,10.0,4887.44
+ORD-10083,2025-02-19,Europe,France,Retail Store,Hardware Terminal,Enterprise,9,454.46,0.0,4090.14
+ORD-10317,2025-08-31,North America,United States,Online Direct,Hardware Terminal,Mid-Market,6,633.95,0.0,3803.7
+ORD-10086,2025-01-26,Asia Pacific,Japan,Enterprise Sales,Analytics Suite,Mid-Market,6,548.48,0.0,3290.88
+ORD-10234,2025-02-25,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Mid-Market,15,476.76,20.0,5721.12
+ORD-10146,2025-12-15,North America,Canada,Enterprise Sales,Analytics Suite,Enterprise,34,535.32,5.0,17290.84
+ORD-10181,2025-10-17,North America,United States,Retail Store,Consulting Services,Enterprise,1,1179.59,10.0,1061.63
+ORD-10076,2025-04-12,Asia Pacific,Australia,Online Direct,Consulting Services,Small Business,20,1121.43,10.0,20185.74
+ORD-10025,2025-03-24,Asia Pacific,Australia,Online Direct,Analytics Suite,Mid-Market,3,291.38,10.0,786.73
+ORD-10433,2025-10-04,North America,United States,Partner Reseller,Hardware Terminal,Small Business,19,856.3,10.0,14642.73
+ORD-10395,2025-06-06,North America,Canada,Partner Reseller,Analytics Suite,Mid-Market,28,432.45,0.0,12108.6
+ORD-10148,2025-11-09,North America,United States,Partner Reseller,Consulting Services,Mid-Market,12,958.29,10.0,10349.53
+ORD-10191,2025-05-30,Latin America,Mexico,Enterprise Sales,Hardware Terminal,Small Business,13,784.05,10.0,9173.39
+ORD-10248,2025-12-29,Latin America,Brazil,Partner Reseller,Cloud Storage,Small Business,28,205.65,5.0,5470.29
+ORD-10117,2025-01-20,Asia Pacific,Japan,Online Direct,Hardware Terminal,Mid-Market,7,1057.77,5.0,7034.17
+ORD-10134,2025-05-26,Europe,United Kingdom,Online Direct,Analytics Suite,Mid-Market,11,353.17,20.0,3107.9
+ORD-10462,2025-04-13,North America,Canada,Retail Store,Consulting Services,Enterprise,17,1409.6,15.0,20368.72
+ORD-10088,2025-05-02,North America,Canada,Enterprise Sales,Cloud Storage,Enterprise,8,184.07,,1472.56
+ORD-10157,2025-05-17,Asia Pacific,Japan,Online Direct,Cloud Storage,Mid-Market,21,,15.0,
+ORD-10405,2025-04-05,Asia Pacific,Australia,Enterprise Sales,Consulting Services,Enterprise,37,1374.57,0.0,50859.09
+ORD-10460,2025-05-10,North America,United States,Enterprise Sales,Consulting Services,Small Business,37,1270.91,5.0,44672.49
+ORD-10068,2025-10-24,Europe,United Kingdom,Retail Store,Hardware Terminal,Small Business,18,1043.62,20.0,15028.13
+ORD-10291,2025-07-03,Europe,France,Enterprise Sales,Analytics Suite,Small Business,31,602.88,15.0,15885.89
+ORD-10156,2025-09-21,Asia Pacific,Australia,Partner Reseller,Hardware Terminal,Enterprise,12,884.33,15.0,9020.17
+ORD-10235,2025-03-03,Europe,United Kingdom,Retail Store,Hardware Terminal,Small Business,23,1153.12,10.0,23869.58
+ORD-10211,2025-11-22,Asia Pacific,Australia,Partner Reseller,Consulting Services,Mid-Market,38,542.25,15.0,17514.67
+ORD-10281,2025-06-22,Asia Pacific,Singapore,Retail Store,Hardware Terminal,Enterprise,20,1140.83,20.0,18253.28
+ORD-10432,2025-10-14,Europe,Germany,Partner Reseller,Hardware Terminal,Mid-Market,8,627.22,20.0,4014.21
+ORD-10272,2025-04-07,Asia Pacific,Singapore,Enterprise Sales,Analytics Suite,Enterprise,268,625.98,10.0,150986.38
+ORD-10357,2025-11-19,Asia Pacific,Japan,Retail Store,Cloud Storage,Small Business,10,,5.0,
+ORD-10341,2025-04-28,Latin America,Brazil,Retail Store,Hardware Terminal,Small Business,23,1008.39,0.0,23192.97
+ORD-10304,2025-05-17,Latin America,Mexico,Partner Reseller,Consulting Services,Small Business,7,563.0,5.0,3743.95
+ORD-10249,2025-07-20,Asia Pacific,Japan,Enterprise Sales,Consulting Services,Small Business,19,655.89,20.0,9969.53
+ORD-10168,2025-11-17,Asia Pacific,Japan,Enterprise Sales,Cloud Storage,Mid-Market,4,166.86,5.0,634.07
+ORD-10403,2025-08-02,Asia Pacific,Japan,Retail Store,Cloud Storage,Mid-Market,34,233.5,5.0,7542.05
+ORD-10484,2025-01-03,North America,Canada,Enterprise Sales,Cloud Storage,Small Business,15,222.15,20.0,2665.8
+ORD-10336,2025-09-04,Latin America,Brazil,Enterprise Sales,Consulting Services,Small Business,3,1338.75,0.0,4016.25
+ORD-10176,2025-10-07,Europe,Germany,Partner Reseller,Hardware Terminal,Mid-Market,32,770.23,5.0,23414.99
+ORD-10297,2025-12-04,Asia Pacific,Japan,Retail Store,Hardware Terminal,Small Business,31,964.66,0.0,29904.46
+ORD-10211,2025-11-22,Asia Pacific,Australia,Partner Reseller,Consulting Services,Mid-Market,38,542.25,15.0,17514.67
+ORD-10172,2025-09-03,Europe,France,Enterprise Sales,Consulting Services,Mid-Market,20,,0.0,
+ORD-10066,2025-11-28,North America,United States,Partner Reseller,Analytics Suite,Enterprise,15,676.98,0.0,10154.7
+ORD-10267,2025-12-15,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Mid-Market,13,396.85,0.0,5159.05
+ORD-10428,2025-06-04,Asia Pacific,Australia,Online Direct,Hardware Terminal,Mid-Market,16,702.4,20.0,8990.72
+ORD-10119,2025-11-02,Latin America,Brazil,Enterprise Sales,Hardware Terminal,Enterprise,27,905.6,15.0,20783.52
+ORD-10411,2025-11-10,Latin America,Brazil,Online Direct,Cloud Storage,Mid-Market,20,202.66,10.0,3647.88
+ORD-10447,2025-12-31,Europe,Germany,Retail Store,Consulting Services,Enterprise,28,1090.16,5.0,28998.26
+ORD-10012,2025-03-26,North America,United States,Online Direct,Analytics Suite,Enterprise,35,588.68,20.0,16483.04
+ORD-10033,2025-12-13,Asia Pacific,Australia,Partner Reseller,Hardware Terminal,Mid-Market,26,949.88,15.0,20992.35
+ORD-10097,2025-11-02,North America,United States,Enterprise Sales,Consulting Services,Mid-Market,11,876.75,20.0,7715.4
+ORD-10150,2025-12-02,Asia Pacific,Singapore,Retail Store,Consulting Services,Enterprise,19,578.28,15.0,9339.22
+ORD-10011,2025-05-03,Europe,United Kingdom,Enterprise Sales,Analytics Suite,Mid-Market,2,333.63,10.0,600.53
+ORD-10331,2025-09-03,Asia Pacific,Japan,Enterprise Sales,Hardware Terminal,Enterprise,15,735.11,15.0,9372.65
+ORD-10378,2025-04-06,North America,Canada,Enterprise Sales,Hardware Terminal,Mid-Market,29,844.86,20.0,19600.75
+ORD-10228,2025-07-10,Latin America,Brazil,Online Direct,Consulting Services,Enterprise,27,1373.43,20.0,29666.09
+ORD-10216,2025-02-22,Latin America,Brazil,,Hardware Terminal,Mid-Market,9,783.05,0.0,7047.45
+ORD-10178,2025-01-07,Europe,United Kingdom,Retail Store,Hardware Terminal,Small Business,31,,15.0,
+ORD-10243,2025-02-21,Asia Pacific,Australia,Partner Reseller,Analytics Suite,Mid-Market,34,429.4,5.0,13869.62

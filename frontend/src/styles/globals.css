@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #F5F5F0;
+  --bg-surface: #FFFFFF;
+  --bg-secondary: #EEEFE9;
+  --bg-hover: #E5E7DF;
+  --text-primary: #202722;
+  --text-secondary: #69736B;
+  --text-muted: #929A92;
+  --accent: #285C4D;
+  --accent-hover: #1E473B;
+  --accent-soft: #E7EEE8;
+  --accent-contrast: #FFFFFF;
+  --btn-primary: #285C4D;
+  --btn-primary-hover: #1E473B;
+  --btn-primary-text: #FFFFFF;
+  --border: #D8DED8;
+  --border-strong: #C2CBC2;
+  --warm: #B47742;
+  --warm-soft: #F4EAE0;
+  --error: #A94C42;
+  --error-soft: #F5E8E6;
+
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #171C19;
+  --bg-surface: #222A25;
+  --bg-secondary: #29332D;
+  --bg-hover: #313C35;
+  --text-primary: #F0F1EB;
+  --text-secondary: #A8B2A9;
+  --text-muted: #7C877E;
+  --accent: #82A88E;
+  --accent-hover: #93B79E;
+  --accent-soft: #26352C;
+  --accent-contrast: #131815;
+  --btn-primary: #2C6453;
+  --btn-primary-hover: #357763;
+  --btn-primary-text: #F0F1EB;
+  --border: #354039;
+  --border-strong: #46544B;
+  --warm: #C88E5B;
+  --warm-soft: #31271E;
+  --error: #CE6E64;
+  --error-soft: #332220;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.dm-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.dm-surface-secondary {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+}

@@ -1,0 +1,45 @@
+databases:
+  - name: datamind-db
+    databaseName: datamind
+    user: datamind
+    plan: free
+
+services:
+  - type: web
+    name: datamind-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile.api
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: API_V1_PREFIX
+        value: /api/v1
+      - key: DATABASE_URL
+        fromDatabase:
+          name: datamind-db
+          property: connectionString
+      - key: LOCAL_JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://samarthgudoorkar-max.github.io,http://localhost:5173,http://localhost:5174
+      - key: STORAGE_BACKEND
+        value: local
+      - key: LOCAL_STORAGE_DIR
+        value: /app/storage
+      - key: SAMPLE_DATASETS_DIR
+        value: /app/sample_datasets
+      - key: OPENROUTER_MODEL
+        value: openrouter/free
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_JWT_SECRET
+        sync: false
