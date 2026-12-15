@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "datamind-backend"
 version = "0.1.0"
 description = "DataMind AI-powered data intelligence and analytics backend."
-readme = "../README.md"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115.0,<1.0.0",
