@@ -28,9 +28,9 @@ services:
       - key: STORAGE_BACKEND
         value: local
       - key: LOCAL_STORAGE_DIR
-        value: /app/storage
+        value: /repo/backend/storage
       - key: SAMPLE_DATASETS_DIR
-        value: /app/sample_datasets
+        value: /repo/sample_datasets
       - key: OPENROUTER_MODEL
         value: openrouter/free
       - key: OPENROUTER_API_KEY

@@ -4,9 +4,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
     PORT=8000 \
-    SAMPLE_DATASETS_DIR=/app/sample_datasets
+    SAMPLE_DATASETS_DIR=/repo/sample_datasets \
+    LOCAL_STORAGE_DIR=/repo/backend/storage
 
-WORKDIR /app
+WORKDIR /repo/backend
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
@@ -14,15 +15,15 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
-COPY backend/pyproject.toml ./
-RUN pip install --upgrade pip && pip install .
-
-COPY backend/alembic.ini ./
+COPY README.md /repo/README.md
+COPY backend/pyproject.toml ./pyproject.toml
+COPY backend/alembic.ini ./alembic.ini
 COPY backend/alembic ./alembic
 COPY backend/app ./app
-COPY sample_datasets ./sample_datasets
+COPY sample_datasets /repo/sample_datasets
 
-RUN mkdir -p /app/storage
+RUN pip install --upgrade pip && pip install . \
+    && mkdir -p /repo/backend/storage
 
 EXPOSE 8000
 
